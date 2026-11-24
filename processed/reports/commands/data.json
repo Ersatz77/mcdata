@@ -47,7 +47,7 @@
                       "children": {
                         "criterion": {
                           "argument": {
-                            "type": "minecraft:string"
+                            "type": "minecraft:greedy_string"
                           },
                           "custom_suggestion": {
                             "type": "minecraft:ask_server"
@@ -166,7 +166,7 @@
                       "children": {
                         "criterion": {
                           "argument": {
-                            "type": "minecraft:string"
+                            "type": "minecraft:greedy_string"
                           },
                           "custom_suggestion": {
                             "type": "minecraft:ask_server"
@@ -517,7 +517,7 @@
       "children": {
         "target": {
           "argument": {
-            "type": "minecraft:string"
+            "type": "minecraft:word"
           },
           "children": {
             "reason": {
@@ -9890,7 +9890,7 @@
           "children": {
             "id": {
               "argument": {
-                "type": "minecraft:string"
+                "type": "minecraft:quoted_string"
               },
               "children": {
                 "description": {
@@ -9923,7 +9923,7 @@
           "children": {
             "name": {
               "argument": {
-                "type": "minecraft:string"
+                "type": "minecraft:quoted_string"
               },
               "custom_suggestion": {
                 "type": "minecraft:ask_server"
@@ -9944,14 +9944,14 @@
           "children": {
             "name": {
               "argument": {
-                "type": "minecraft:string"
+                "type": "minecraft:quoted_string"
               },
               "children": {
                 "after": {
                   "children": {
                     "existing": {
                       "argument": {
-                        "type": "minecraft:string"
+                        "type": "minecraft:quoted_string"
                       },
                       "custom_suggestion": {
                         "type": "minecraft:ask_server"
@@ -9972,7 +9972,7 @@
                   "children": {
                     "existing": {
                       "argument": {
-                        "type": "minecraft:string"
+                        "type": "minecraft:quoted_string"
                       },
                       "custom_suggestion": {
                         "type": "minecraft:ask_server"
@@ -13703,7 +13703,7 @@
           "children": {
             "name": {
               "argument": {
-                "type": "minecraft:string"
+                "type": "minecraft:greedy_string"
               },
               "executable": true,
               "permissions": {
@@ -16531,7 +16531,7 @@
       "children": {
         "command": {
           "argument": {
-            "type": "minecraft:string"
+            "type": "minecraft:greedy_string"
           },
           "executable": true,
           "permissions": {
@@ -19050,7 +19050,7 @@
       "children": {
         "target": {
           "argument": {
-            "type": "minecraft:string"
+            "type": "minecraft:word"
           },
           "custom_suggestion": {
             "type": "minecraft:ask_server"
@@ -21004,6 +21004,7 @@
               "children": {
                 "time": {
                   "argument": {
+                    "min": 0,
                     "type": "minecraft:time"
                   },
                   "children": {
@@ -21061,7 +21062,7 @@
               "children": {
                 "objective": {
                   "argument": {
-                    "type": "minecraft:string"
+                    "type": "minecraft:word"
                   },
                   "children": {
                     "criteria": {
@@ -22660,7 +22661,7 @@
               "children": {
                 "name": {
                   "argument": {
-                    "type": "minecraft:string"
+                    "type": "minecraft:word"
                   },
                   "executable": true,
                   "permissions": {
@@ -22685,7 +22686,7 @@
               "children": {
                 "name": {
                   "argument": {
-                    "type": "minecraft:string"
+                    "type": "minecraft:word"
                   },
                   "custom_suggestion": {
                     "type": "minecraft:ask_server"
@@ -22724,7 +22725,7 @@
           "children": {
             "team": {
               "argument": {
-                "type": "minecraft:string"
+                "type": "minecraft:word"
               },
               "children": {
                 "displayName": {
@@ -23423,7 +23424,7 @@
           "children": {
             "var": {
               "argument": {
-                "type": "minecraft:string"
+                "type": "minecraft:word"
               },
               "executable": true,
               "permissions": {
@@ -23953,7 +23954,6 @@
           "children": {
             "time": {
               "argument": {
-                "min": -2147483648,
                 "type": "minecraft:time"
               },
               "executable": true,
@@ -23980,7 +23980,6 @@
                   "children": {
                     "time": {
                       "argument": {
-                        "min": -2147483648,
                         "type": "minecraft:time"
                       },
                       "executable": true,
@@ -24071,6 +24070,7 @@
                   "children": {
                     "time": {
                       "argument": {
+                        "min": 0,
                         "type": "minecraft:time"
                       },
                       "executable": true,
@@ -24193,6 +24193,7 @@
           "children": {
             "time": {
               "argument": {
+                "min": 0,
                 "type": "minecraft:time"
               },
               "executable": true,
@@ -24293,16 +24294,19 @@
               "children": {
                 "fadeIn": {
                   "argument": {
+                    "min": 0,
                     "type": "minecraft:time"
                   },
                   "children": {
                     "stay": {
                       "argument": {
+                        "min": 0,
                         "type": "minecraft:time"
                       },
                       "children": {
                         "fadeOut": {
                           "argument": {
+                            "min": 0,
                             "type": "minecraft:time"
                           },
                           "executable": true,
@@ -24389,7 +24393,7 @@
       "children": {
         "hostname": {
           "argument": {
-            "type": "minecraft:string"
+            "type": "minecraft:quoted_string"
           },
           "children": {
             "port": {

@@ -57,7 +57,7 @@
         },
         "type": "minecraft:add"
       },
-      "label": "N"
+      "label": "Final Density"
     }
   ],
   "default_fluid": "minecraft:water",

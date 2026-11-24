@@ -1,0 +1,9 @@
+[
+  {
+    "transformer": "minecraft:honeycomb",
+    "type": "minecraft:transform_block"
+  },
+  {
+    "type": "minecraft:drop_item"
+  }
+]
