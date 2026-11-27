@@ -293,6 +293,7 @@ minecraft:villagers_can_sleep_on_bed
 minecraft:wall_corals
 minecraft:wall_hanging_signs
 minecraft:wall_post_override
+minecraft:wall_side_shape_override
 minecraft:wall_signs
 minecraft:walls
 minecraft:warped_stems
